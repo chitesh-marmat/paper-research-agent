@@ -1,4 +1,4 @@
-# Environment & secrets
+# Environment & security
 .env
 
 # Personal data — PDFs and processed outputs stay local
@@ -22,9 +22,8 @@ env/
 # IDE / OS
 .DS_Store
 **/.DS_Store
-.claude/
 
-# Local AI context files
+
 context.md
 
 # PDF files (safety net — drop PDFs in input/ only)
